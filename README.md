@@ -8,7 +8,7 @@
 
 <h3 align="left">Connect with ME :</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/ishankatoch" target="blank">LinkedIn</a> 
+<a href="https://www.linkedin.com/in/ishan-katoch" target="blank">LinkedIn</a> 
 </p>
 
 <h3 align="left">Languages and Tools :</h3>
