@@ -1,7 +1,6 @@
 <h1 align="center">Heya<img align="center" src="https://user-images.githubusercontent.com/26017543/213809353-c908d93c-3dff-4694-9d13-e0e5cbdb879c.png" alt="Waving Hand" width="36" height="36" style="max-width: 100%;"> it's <strong>Ishan Katoch</strong></h1>
 
-<h2 align="center"><i>AI Engineer @ <a href="https://shorthills.ai">Shorthills AI</a> &nbsp;·&nbsp; TIET CSE '25 &nbsp;·&nbsp; Based in India</i> 🧙</h2>
-
+<h2 align="center"><i>AI Engineer @ <a href="https://shorthills.ai">Shorthills AI</a> &nbsp;·&nbsp; TIET CSE '25 
 <br>
 <img align="center" width=1100 alt="coding" src="https://github.com/user-attachments/assets/ffb0cab8-8de0-403a-b546-72fd0db3c3f8">
 
@@ -9,7 +8,7 @@
 
 <h3 align="left">Connect with ME :</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/ishankatoch" target="blank">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:ishan.katoch@shorthills.ai">ishan.katoch@shorthills.ai</a>
+<a href="https://www.linkedin.com/in/ishankatoch" target="blank">LinkedIn</a> 
 </p>
 
 <h3 align="left">Languages and Tools :</h3>
