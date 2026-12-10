@@ -1,30 +1,57 @@
-<h1 align="center">Ishan Katoch</h1>
+### Ishan Katoch
 
-<p align="center">AI Engineer at <a href="https://shorthills.ai">Shorthills AI</a>, previously AI R&amp;D intern at Samsung.<br>
-I work on generative-AI systems: RAG, multi-agent workflows, and LLM optimisation.</p>
+Senior AI Engineer. I build LLM products in Python, mostly agents, retrieval and evaluation, and the backends that keep them reliable. When a library I depend on breaks, I try to fix it upstream.
 
-<p align="center">
-  <img width="900" alt="Generative AI, Machine Learning, AI Agents, Model Context Protocol, NLP" src="https://github.com/user-attachments/assets/ffb0cab8-8de0-403a-b546-72fd0db3c3f8">
-</p>
+[LinkedIn](https://www.linkedin.com/in/ishan-katoch) | [ORCID](https://orcid.org/0009-0004-1013-2661) | [Medium](https://medium.com/@ikatoch72)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white" alt="Databricks">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat" alt="Azure">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat" alt="AWS">
-</p>
+#### Open source
 
-### Open source and research
-- Merged a tokeniser performance fix into Hugging Face Transformers, cutting a 5,000-token worst case from about 7.3 seconds to 0.5 milliseconds. [PR #46323](https://github.com/huggingface/transformers/pull/46323)
-- First-author paper at ICDSAAI 2023 on deep-learning student-engagement detection.
+13 merged pull requests across 7 projects in 2026, mostly bug fixes with regression tests.
 
-### Background
-Azure AI Engineer (AI-102) and Databricks Generative AI certified. CodeChef 5&#9733; (top 5%), Kaggle Datasets Expert.
+| Project | What I worked on | Pull requests |
+| :-- | :-- | :-- |
+| [Hugging Face Transformers](https://github.com/huggingface/transformers) | Tokenizer slowdowns after the v5 refactor, where one 5,000-token case went from 7.3 s to 0.5 ms[^bench], and a stale cache that broke encode and decode round trips | [#46323](https://github.com/huggingface/transformers/pull/46323) [#46535](https://github.com/huggingface/transformers/pull/46535) [#47425](https://github.com/huggingface/transformers/pull/47425) [#47557](https://github.com/huggingface/transformers/pull/47557) [#47440](https://github.com/huggingface/transformers/pull/47440) |
+| [Celery / Kombu](https://github.com/celery/kombu) | Messages lost on AWS SQS at worker shutdown, the reconnect bug that fix exposed, and a Redis test that closed a 2015 issue | [#2648](https://github.com/celery/kombu/pull/2648) [#2782](https://github.com/celery/kombu/pull/2782) [#2695](https://github.com/celery/kombu/pull/2695) |
+| [aiohttp](https://github.com/aio-libs/aiohttp) | A crash when reusing connections with `keepalive_timeout=None`, backported to 3.14 and 3.15 | [#13757](https://github.com/aio-libs/aiohttp/pull/13757) |
+| [OpenTelemetry GenAI](https://github.com/open-telemetry/opentelemetry-python-genai) | Trace context leaking out of smolagents streams | [#1006](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1006) |
+| [Pydantic Settings](https://github.com/pydantic/pydantic-settings) | `AliasPath` settings that failed to parse | [#980](https://github.com/pydantic/pydantic-settings/pull/980) |
+| [Hugging Face PEFT](https://github.com/huggingface/peft) | Test coverage for the RandLoRA tuner | [#3513](https://github.com/huggingface/peft/pull/3513) |
+| [A2A JS SDK](https://github.com/a2aproject/a2a-js) | Proto3 JSON conformance tests against the Python SDK | [#644](https://github.com/a2aproject/a2a-js/pull/644) |
 
-### Links
-[Portfolio](https://ishan-katoch.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/ishan-katoch)
+> [!NOTE]
+> In review: fixes for Google ADK, LiteLLM and Transformers.
+
+<details>
+<summary>Code reviews and bug reports</summary>
+<br>
+
+- Reproduced and measured a Redis busy-loop fix in Kombu before it merged ([#2776](https://github.com/celery/kombu/pull/2776)).
+- Reviewed an SQS reject fix in Kombu at the maintainer's request and found a cache that was never refreshed ([#2784](https://github.com/celery/kombu/pull/2784)).
+- Reported a streaming telemetry bug in Google ADK that recorded one answer as 137 messages. The ADK team reworked it for every non-Gemini model ([#7815](https://github.com/google/adk-python/pull/7815)).
+- Co-author credit on a chat-template fix in sentence-transformers ([#3902](https://github.com/huggingface/sentence-transformers/pull/3902)).
+
+</details>
+
+#### Research
+
+- **Structure Over Semantics: A Controlled Re-Evaluation of Multi-Party Conversation Disentanglement.** ROCLING 2026, sole author. [Paper](https://aclanthology.org/2026.rocling-main.36/) | [Code](https://github.com/ishan-1010/structure-over-semantics)
+- **Reproducing and Extending ReAct with Open-Source Local Language Models.** Preprint, 2026. [Zenodo](https://zenodo.org/records/19508009)
+- **Evaluation of Student Engagement Using Deep Learning in E-Learning Environment.** ICDSAAI 2023, first author. [IEEE Xplore](https://ieeexplore.ieee.org/document/10452535)
+
+#### Talks and workshops
+
+| When | Where | Topic | Material |
+| :-- | :-- | :-- | :-- |
+| Dec 2026 | MeghManthan, GDG Cloud New Delhi | Building interfaces with Gemini and A2UI | [Codelab](https://github.com/ishan-1010/a2ui-codelab) |
+| Nov 2026 | DevFest Jalandhar | Chrome DevTools for broken or slow websites | [Demo](https://github.com/ishan-1010/devfest-devtools-demo) |
+| Oct 2026 | CNCF Chandigarh | Why an observability bill can outgrow the cluster bill | |
+| Apr 2026 | Build with AI, GDG Cloud New Delhi | Vector search with AlloyDB Omni on GKE | [Workshop kit](https://github.com/ishan-1010/AlloyDB-Omni-EmbeddingGemma-on-GKE) |
+| Feb 2026 | IEEE IGDTUW | A self-correcting Gemini agent | [Notebook](https://github.com/ishan-1010/IEEE-IGDTUW-Workshop-Agentic) |
+
+#### Projects
+
+- [Prahari](https://github.com/ishan-1010/Prahari): reads work permits and sensor data together to catch industrial-safety risks no single alarm flags, and routes every action through human approval.
+- [Agent Injection Suite](https://github.com/ishan-1010/agent-injection-suite): offline tests that score how well an AI agent resists prompt injection and tool misuse.
+- [Token Atlas](https://token-atlas-nu.vercel.app): compares 10 LLM tokenizers across 28 languages, in the browser.
+
+[^bench]: Measured locally on the reproduction from the original issue.
