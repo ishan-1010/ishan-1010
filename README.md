@@ -1,10 +1,25 @@
-### Ishan Katoch
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Ishan Katoch, Senior AI Engineer. An animated diagram shows one request moving through retrieval, an LLM, tools and evaluation." src="assets/header-light.svg" width="100%">
+</picture>
 
-Senior AI Engineer. I build LLM products in Python, mostly agents, retrieval and evaluation, and the backends that keep them reliable. When a library I depend on breaks, I try to fix it upstream.
+I build LLM products in Python, mostly agents, retrieval and evaluation, and the backends that keep them reliable. When a library I depend on breaks, I try to fix it upstream.
 
-[LinkedIn](https://www.linkedin.com/in/ishan-katoch) | [ORCID](https://orcid.org/0009-0004-1013-2661) | [Medium](https://medium.com/@ikatoch72)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ishan--katoch-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishan-katoch)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--1013--2661-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-1013-2661)
+[![Medium](https://img.shields.io/badge/Medium-ikatoch72-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@ikatoch72)
 
-#### Open source
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="13 merged pull requests across 7 projects in 2026. Transformers tokenizer fix from 7.3 seconds to 0.5 milliseconds. Sole-author ROCLING 2026 paper in the ACL Anthology. 5 talks at CNCF, GDG and IEEE events." src="assets/stats-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Python, PyTorch, FastAPI, Flask, Redis, PostgreSQL, Google Cloud, Azure, AWS, Docker, Kubernetes, GitHub Actions" src="assets/stack-light.svg" height="40">
+</picture>
+
+### Open source
 
 13 merged pull requests across 7 projects in 2026, mostly bug fixes with regression tests.
 
@@ -32,13 +47,13 @@ Senior AI Engineer. I build LLM products in Python, mostly agents, retrieval and
 
 </details>
 
-#### Research
+### Research
 
 - **Structure Over Semantics: A Controlled Re-Evaluation of Multi-Party Conversation Disentanglement.** ROCLING 2026, sole author. [Paper](https://aclanthology.org/2026.rocling-main.36/) | [Code](https://github.com/ishan-1010/structure-over-semantics)
 - **Reproducing and Extending ReAct with Open-Source Local Language Models.** Preprint, 2026. [Zenodo](https://zenodo.org/records/19508009)
 - **Evaluation of Student Engagement Using Deep Learning in E-Learning Environment.** ICDSAAI 2023, first author. [IEEE Xplore](https://ieeexplore.ieee.org/document/10452535)
 
-#### Talks and workshops
+### Talks and workshops
 
 | When | Where | Topic | Material |
 | :-- | :-- | :-- | :-- |
@@ -48,7 +63,7 @@ Senior AI Engineer. I build LLM products in Python, mostly agents, retrieval and
 | Apr 2026 | Build with AI, GDG Cloud New Delhi | Vector search with AlloyDB Omni on GKE | [Workshop kit](https://github.com/ishan-1010/AlloyDB-Omni-EmbeddingGemma-on-GKE) |
 | Feb 2026 | IEEE IGDTUW | A self-correcting Gemini agent | [Notebook](https://github.com/ishan-1010/IEEE-IGDTUW-Workshop-Agentic) |
 
-#### Projects
+### Projects
 
 - [Prahari](https://github.com/ishan-1010/Prahari): reads work permits and sensor data together to catch industrial-safety risks no single alarm flags, and routes every action through human approval.
 - [Agent Injection Suite](https://github.com/ishan-1010/agent-injection-suite): offline tests that score how well an AI agent resists prompt injection and tool misuse.
