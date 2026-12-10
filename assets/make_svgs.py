@@ -124,8 +124,8 @@ def stats(t):
   <rect x="{x + 0.5}" y="0.5" width="{w - 1}" height="111" rx="12" fill="{t["panel"]}" stroke="{t["line"]}"/>
   <rect x="{x + 18}" y="20" width="0" height="3" rx="1.5" fill="url(#acc)"><animate attributeName="width" begin="{0.2 + 0.18 * i:.2f}s" dur="0.7s" values="0;28" fill="freeze"/></rect>
   <text x="{x + 18}" y="{52 if size == 30 else 50}" style="font:700 {size}px {SANS};fill:{t["text"]}">{big}</text>
-  <text x="{x + 18}" y="78" style="font:500 14px {SANS};fill:{t["text"]}">{l1}</text>
-  <text x="{x + 18}" y="97" style="font:400 13px {SANS};fill:{t["muted"]}">{l2}</text>
+  <text x="{x + 18}" y="79" style="font:600 16px {SANS};fill:{t["text"]}">{l1}</text>
+  <text x="{x + 18}" y="99" style="font:400 14.5px {SANS};fill:{t["muted"]}">{l2}</text>
 </g>''')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 112" width="1000" height="112" role="img" aria-label="13 merged pull requests across 7 projects. Transformers tokenizer fix from 7.3 seconds to 0.5 milliseconds. Sole-author ROCLING 2026 paper. 5 talks at CNCF, GDG and IEEE events.">
 <defs><linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="{t["a1"]}"/><stop offset="1" stop-color="{t["a2"]}"/></linearGradient></defs>

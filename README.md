@@ -7,7 +7,7 @@ I build LLM products in Python, mostly agents, retrieval and evaluation, and the
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ishan--katoch-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishan-katoch)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--1013--2661-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-1013-2661)
-[![Medium](https://img.shields.io/badge/Medium-ikatoch72-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@ikatoch72)
+[![Medium](https://img.shields.io/badge/Medium-ikatoch72-3d3d3d?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@ikatoch72)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
@@ -21,7 +21,7 @@ I build LLM products in Python, mostly agents, retrieval and evaluation, and the
 
 ### Open source
 
-13 merged pull requests across 7 projects in 2026, mostly bug fixes with regression tests.
+Mostly bug fixes with regression tests, merged by each project's maintainers.
 
 | Project | What I worked on | Pull requests |
 | :-- | :-- | :-- |
